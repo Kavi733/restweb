@@ -556,6 +556,6 @@ OUTPUT:
 ![alt text](<Screenshot 2026-12-02 223734.png>)
 ![alt text](<Screenshot 2026-12-02 223803.png>)
 ![alt text](<Screenshot 2026-12-02 223830.png>)
-![alt text](<Screenshot 2026-12-02 223850.png>)
+![alt text](<Screenshot 2026-12-02 223850.png>) 
 RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
