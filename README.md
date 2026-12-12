@@ -554,10 +554,6 @@ body {
 
 
 ## OUTPUT:
-![alt text](<Screenshot 2026-12-04 142143.png>)
-![alt text](<Screenshot 2026-12-04 142236.png>)
-![alt text](<Screenshot 2026-12-04 142321.png>)
-![alt text](<Screenshot 2026-12-04 142343.png>)
 
 
 ## RESULT:
