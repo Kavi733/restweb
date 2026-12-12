@@ -554,6 +554,10 @@ body {
 
 
 ## OUTPUT:
+(<Screenshot 2026-12-04 142143.png>)
+(<Screenshot 2026-12-04 142236.png>)
+(<Screenshot 2026-12-04 142321.png>)
+(<Screenshot 2026-12-04 142343.png>)
 
 
 ## RESULT:
