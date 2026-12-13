@@ -554,12 +554,14 @@ body {
 
 
 ## OUTPUT:
-(<Screenshot 2026-12-04 142143.png>)
-(<Screenshot 2026-12-04 142236.png>)
-(<Screenshot 2026-12-04 142321.png>)
-(<Screenshot 2026-12-04 142343.png>)
-
-
+![alt text](<Screenshot 2026-12-04 161858.png>)
+![alt text](<Screenshot 2026-12-04 161915.png>)
+![alt text](<Screenshot 2026-12-04 161932.png>)
+![alt text](<Screenshot 2026-12-04 161956.png>)
+![alt text](<Screenshot 2026-12-04 162015.png>)
+![alt text](<Screenshot 2026-12-04 162033.png>)
+![alt text](<Screenshot 2026-12-04 162052.png>)
+![alt text](<Screenshot 2026-12-04 162116.png>)
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
 
